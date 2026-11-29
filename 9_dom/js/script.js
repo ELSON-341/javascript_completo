@@ -46,3 +46,30 @@ const li = document.createElement('li')
 navLisnks.appendChild(li)
 
 li.innerHTML = '<a href="#">Ajuda</a>'
+
+// 8 - replaceChild
+const h2 = document.createElement('h2')
+
+h2.textContent = 'Meu novo titulo'
+
+header.replaceChild(h2, title)
+
+// 9 - creatTextNode
+const myText = document.createTextNode('Agora vamos colar mais um titulo')
+
+const h3 = document.createElement('h3')
+
+h3.appendChild(myText)
+console.log(h3)
+
+mainContainer.prepend(h3)
+
+// 10 - trabalhando com atributo
+const firstNink = navLisnks.querySelector('a') 
+console.log(firstNink)
+
+firstNink.setAttribute('href', 'https://www.google.com')
+
+console.log(firstNink.getAttribute('href'))
+
+firstNink.setAttribute('target', '_blank') 
