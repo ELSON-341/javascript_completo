@@ -72,4 +72,29 @@ firstNink.setAttribute('href', 'https://www.google.com')
 
 console.log(firstNink.getAttribute('href'))
 
-firstNink.setAttribute('target', '_blank') 
+firstNink.setAttribute('target', '_blank')
+
+// 11 - altura e largura
+const footer = document.querySelector('footer')
+
+console.log(footer.offsetWidth)
+console.log(footer.offsetHeight)
+
+console.log(footer.clientWidth)
+console.log(footer.clientHeight)
+
+// 12 - posição do elemento
+const product1 = products[0]
+
+console.log(product1.getBoundingClientRect())
+
+// 13 -CSS e JS
+mainContainer.style.color = 'red'
+mainContainer.style.backgroundColor = '#333'
+mainContainer.style.paddinBottom = '2rem'
+
+// 14 - alterando estilos de varios elementos
+
+for(const li of listItns) {
+    li.style.background = 'red'
+}
