@@ -23,3 +23,14 @@ thidBtn.addEventListener('click', () => {
     secondBtn.removeEventListener('click', imprimirMensagem)
     
 })
+
+// 3 - argumento evento
+const myTitle = document.querySelector('#my-title')
+
+myTitle.addEventListener('click', (event) => {
+    console.log(event)
+    console.log(event.srcElement)
+    console.log(event.offsetX)
+    console.log(event.pointerType)
+    console.log(event.target)
+})
