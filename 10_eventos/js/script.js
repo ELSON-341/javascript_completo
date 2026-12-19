@@ -61,3 +61,22 @@ a.addEventListener('click', (e) => {
 document.addEventListener('keydown', (e) => {
     console.log(`Soletou a tecla ${e.key}`)   
 })
+
+// 7 - eventos de mouse 
+const mouseEvent = document.querySelector('#mouse')
+
+
+mouseEvent.addEventListener('mousedown', () => {
+  console.log('Pressiono o bão')
+  
+})
+
+mouseEvent.addEventListener('mouseup', () => {
+  console.log('Soltou o bão')
+  
+})
+
+mouseEvent.addEventListener('dblclick', () => {
+  console.log('Clique duplo')
+  
+})
