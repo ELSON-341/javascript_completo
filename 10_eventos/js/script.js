@@ -80,3 +80,29 @@ mouseEvent.addEventListener('dblclick', () => {
   console.log('Clique duplo')
   
 })
+
+// // 8 - movimento do maouse 
+// document.addEventListener('mousemove', (e) => {
+//     console.log(`No eixo x: ${e.x}`)
+//     console.log(`No eixo y: ${e.y}`)
+// })
+
+// 9 - eventos de scroll
+window.addEventListener('scroll', (e) => {
+    if(window.pageYOffset > 200) {
+        console.log('Passamos de 200px') 
+    }
+})
+
+// 10 - evento de focus/blur
+const input = document.querySelector('#my-input')
+
+input.addEventListener('focus', (e) => {
+    console.log('Entrou no input')
+})
+
+input.addEventListener('blur', (e) => {
+    console.log('Saiu do input')
+})
+
+// 11 - eventos de carragamento
