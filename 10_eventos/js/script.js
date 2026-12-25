@@ -1,4 +1,4 @@
-'use strict'
+// 'use strict'
 // 1 - adicinando evendos 
 const btn = document.querySelector('#my-button')
 
@@ -106,3 +106,32 @@ input.addEventListener('blur', (e) => {
 })
 
 // 11 - eventos de carragamento
+window.addEventListener('load', () => {
+    console.log('A página carregou!')
+})
+
+window.addEventListener('beforeunload', (e) => {
+    e.preventDefault()
+    e.returnValue = 'Atenção! '
+    console.log('test')
+})
+
+// 12 - debounce
+const debounce = (f, dalay) => {
+    let timeout
+    
+    return (...args) => {
+        if(timeout) {
+            clearTimeout(timeout) 
+        }
+
+        timeout = setTimeout(() => {
+            f.apply(args) 
+        }, dalay)
+    }
+
+}
+
+window.addEventListener('mousemove', debounce(() => {
+    console.log('Executado a cada 400ms')
+}, 400))
