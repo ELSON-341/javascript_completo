@@ -126,7 +126,7 @@ const debounce = (f, dalay) => {
         }
 
         timeout = setTimeout(() => {
-            f.apply(args) 
+            f.apply(args)
         }, dalay)
     }
 
